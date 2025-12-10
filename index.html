@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events App</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header class="app-header">
+            <h1>Events</h1>
+            <div class="controls">
+                <input type="text" id="search-input" placeholder="Search events..." aria-label="Search events">
+                
+                <div class="filter-group">
+                    <select id="category-filter" aria-label="Filter by category">
+                        <option value="">All Categories</option>
+                    </select>
+                    
+                    <select id="sort-select" aria-label="Sort events">
+                        <option value="date-asc">Date (Upcoming)</option>
+                        <option value="date-desc">Date (Latest)</option>
+                        <option value="name-asc">Name (A-Z)</option>
+                        <option value="name-desc">Name (Z-A)</option>
+                        <option value="category-asc">Category (A-Z)</option>
+                    </select>
+                    
+                    <button id="favorites-toggle" class="btn-toggle" aria-pressed="false">
+                        <span class="material-icons">favorite_border</span>
+                        Favorites Only
+                    </button>
+                </div>
+            </div>
+            <div id="tags-filter-container" class="tags-container">
+                <!-- Tags will be injected here -->
+            </div>
+        </header>
+
+        <main>
+            <div id="loading-indicator" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Loading events...</p>
+            </div>
+            
+            <div id="error-container" class="error-message hidden"></div>
+            
+            <div id="events-grid" class="events-grid">
+                <!-- Event cards will be injected here -->
+            </div>
+            
+            <div id="no-results" class="no-results hidden">
+                <p>No events found matching your criteria.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

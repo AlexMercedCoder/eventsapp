@@ -1,0 +1,305 @@
+[
+    {
+        "name": "Tech Conference 2026",
+        "startDate": "2026-03-15",
+        "endDate": "2026-03-17",
+        "startTime": "09:00",
+        "endTime": "17:00",
+        "description": "The biggest tech conference of the year featuring keynotes from industry leaders.",
+        "category": "Technology",
+        "tags": [
+            "Conference",
+            "Tech",
+            "Networking"
+        ],
+        "location": "San Francisco, CA",
+        "registrationUrl": "https://example.com/register/tech2026"
+    },
+    {
+        "name": "Spring Music Festival",
+        "startDate": "2026-04-20",
+        "endDate": "2026-04-22",
+        "startTime": "12:00",
+        "endTime": "23:00",
+        "description": "A three-day music festival celebrating spring with top artists.",
+        "category": "Music",
+        "tags": [
+            "Festival",
+            "Music",
+            "Live"
+        ],
+        "location": "Austin, TX",
+        "registrationUrl": "https://example.com/register/springfest"
+    },
+    {
+        "name": "Community Art Workshop",
+        "startDate": "2026-05-05",
+        "startTime": "10:00",
+        "endTime": "14:00",
+        "description": "Join us for a hands-on art workshop open to all ages.",
+        "category": "Arts",
+        "tags": [
+            "Workshop",
+            "Art",
+            "Community"
+        ],
+        "location": "Community Center, Room B",
+        "registrationUrl": "https://example.com/register/artworkshop"
+    },
+    {
+        "name": "Startup Pitch Night",
+        "startDate": "2026-06-10",
+        "startTime": "18:00",
+        "endTime": "21:00",
+        "description": "Watch local startups pitch their ideas to investors.",
+        "category": "Business",
+        "tags": [
+            "Startup",
+            "Business",
+            "Pitch"
+        ],
+        "location": "Innovation Hub",
+        "registrationUrl": "https://example.com/register/pitchnight"
+    },
+    {
+        "name": "Yoga in the Park",
+        "startDate": "2026-07-01",
+        "startTime": "07:00",
+        "endTime": "08:00",
+        "description": "Start your morning with a refreshing yoga session in the park.",
+        "category": "Health",
+        "tags": [
+            "Yoga",
+            "Health",
+            "Outdoor"
+        ],
+        "location": "Central Park",
+        "registrationUrl": "https://example.com/register/yoga"
+    },
+    {
+        "name": "Web Dev Bootcamp Info Session",
+        "startDate": "2026-08-15",
+        "startTime": "19:00",
+        "endTime": "20:00",
+        "description": "Learn about our upcoming web development bootcamp.",
+        "category": "Education",
+        "tags": [
+            "Coding",
+            "Education",
+            "Web Dev"
+        ],
+        "location": "Online",
+        "registrationUrl": "https://example.com/register/bootcamp"
+    },
+    {
+        "name": "Food Truck Rally",
+        "startDate": "2026-09-05",
+        "startTime": "11:00",
+        "endTime": "16:00",
+        "description": "Taste delicious food from the city's best food trucks.",
+        "category": "Food",
+        "tags": [
+            "Food",
+            "Festival",
+            "Outdoor"
+        ],
+        "location": "Downtown Plaza",
+        "registrationUrl": "https://example.com/register/foodtruck"
+    },
+    {
+        "name": "Charity Run 5K",
+        "startDate": "2026-10-10",
+        "startTime": "08:00",
+        "endTime": "12:00",
+        "description": "Run for a cause! All proceeds go to local charities.",
+        "category": "Sports",
+        "tags": [
+            "Run",
+            "Charity",
+            "Sports"
+        ],
+        "location": "Riverfront Park",
+        "registrationUrl": "https://example.com/register/charityrun"
+    },
+    {
+        "name": "AI & Future Tech Summit",
+        "startDate": "2026-11-12",
+        "startTime": "09:00",
+        "endTime": "18:00",
+        "description": "Exploring the future of Artificial Intelligence and emerging technologies.",
+        "category": "Technology",
+        "tags": [
+            "AI",
+            "Tech",
+            "Summit"
+        ],
+        "location": "Convention Center",
+        "registrationUrl": "https://example.com/register/aisummit"
+    },
+    {
+        "name": "Winter Holiday Market",
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-06",
+        "startTime": "10:00",
+        "endTime": "20:00",
+        "description": "Shop for unique gifts and enjoy holiday treats.",
+        "category": "Shopping",
+        "tags": [
+            "Holiday",
+            "Market",
+            "Shopping"
+        ],
+        "location": "Town Square",
+        "registrationUrl": "https://example.com/register/holidaymarket"
+    },
+    {
+        "name": "Jazz Night",
+        "startDate": "2026-01-20",
+        "startTime": "20:00",
+        "endTime": "23:00",
+        "description": "Live jazz performance by the Blue Note Quartet.",
+        "category": "Music",
+        "tags": [
+            "Jazz",
+            "Music",
+            "Concert"
+        ],
+        "location": "The Jazz Club",
+        "registrationUrl": "https://example.com/register/jazznight"
+    },
+    {
+        "name": "Photography Masterclass",
+        "startDate": "2026-02-14",
+        "startTime": "13:00",
+        "endTime": "17:00",
+        "description": "Improve your photography skills with professional guidance.",
+        "category": "Arts",
+        "tags": [
+            "Photography",
+            "Workshop",
+            "Arts"
+        ],
+        "location": "Studio 54",
+        "registrationUrl": "https://example.com/register/photoclass"
+    },
+    {
+        "name": "Blockchain Expo",
+        "startDate": "2026-03-25",
+        "startTime": "09:00",
+        "endTime": "17:00",
+        "description": "Discover the latest in blockchain technology and crypto.",
+        "category": "Technology",
+        "tags": [
+            "Blockchain",
+            "Crypto",
+            "Tech"
+        ],
+        "location": "Expo Center",
+        "registrationUrl": "https://example.com/register/blockchain"
+    },
+    {
+        "name": "Local Farmers Market",
+        "startDate": "2026-04-10",
+        "startTime": "08:00",
+        "endTime": "13:00",
+        "description": "Fresh produce and handmade goods from local farmers.",
+        "category": "Food",
+        "tags": [
+            "Market",
+            "Food",
+            "Local"
+        ],
+        "location": "Market Square",
+        "registrationUrl": "https://example.com/register/farmersmarket"
+    },
+    {
+        "name": "Gaming Tournament",
+        "startDate": "2026-05-20",
+        "startTime": "10:00",
+        "endTime": "22:00",
+        "description": "Compete in the ultimate e-sports tournament.",
+        "category": "Gaming",
+        "tags": [
+            "Gaming",
+            "Esports",
+            "Competition"
+        ],
+        "location": "Arena",
+        "registrationUrl": "https://example.com/register/gaming"
+    },
+    {
+        "name": "Book Club Meeting",
+        "startDate": "2026-06-15",
+        "startTime": "18:30",
+        "endTime": "20:00",
+        "description": "Discussing 'The Future of Humanity' by Yuval Noah Harari.",
+        "category": "Literature",
+        "tags": [
+            "Books",
+            "Reading",
+            "Club"
+        ],
+        "location": "Public Library",
+        "registrationUrl": "https://example.com/register/bookclub"
+    },
+    {
+        "name": "Sustainable Living Workshop",
+        "startDate": "2026-07-22",
+        "startTime": "14:00",
+        "endTime": "16:00",
+        "description": "Tips and tricks for a more sustainable lifestyle.",
+        "category": "Environment",
+        "tags": [
+            "Sustainability",
+            "Environment",
+            "Workshop"
+        ],
+        "location": "Green Center",
+        "registrationUrl": "https://example.com/register/sustainable"
+    },
+    {
+        "name": "Comedy Night",
+        "startDate": "2026-08-30",
+        "startTime": "21:00",
+        "endTime": "23:00",
+        "description": "A night of laughter with top stand-up comedians.",
+        "category": "Entertainment",
+        "tags": [
+            "Comedy",
+            "Entertainment",
+            "Show"
+        ],
+        "location": "Laugh Factory",
+        "registrationUrl": "https://example.com/register/comedy"
+    },
+    {
+        "name": "Science Fair",
+        "startDate": "2026-09-15",
+        "startTime": "10:00",
+        "endTime": "15:00",
+        "description": "Showcasing innovative science projects from students.",
+        "category": "Education",
+        "tags": [
+            "Science",
+            "Education",
+            "Fair"
+        ],
+        "location": "High School Gym",
+        "registrationUrl": "https://example.com/register/sciencefair"
+    },
+    {
+        "name": "Film Screening: Indie Classics",
+        "startDate": "2026-10-25",
+        "startTime": "19:00",
+        "endTime": "22:00",
+        "description": "Screening of classic independent films followed by Q&A.",
+        "category": "Film",
+        "tags": [
+            "Film",
+            "Movie",
+            "Indie"
+        ],
+        "location": "Indie Cinema",
+        "registrationUrl": "https://example.com/register/filmscreening"
+    }
+]

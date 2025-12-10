@@ -1,0 +1,8 @@
+{
+    "initialEventsUrl": "events.json",
+    "maxRecursiveDepth": 3,
+    "maxRequests": 20,
+    "cacheTtlMinutes": 60,
+    "themeConfigUrl": "theme.json",
+    "enablePwa": false
+}

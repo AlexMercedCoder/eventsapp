@@ -1,0 +1,22 @@
+{
+    "colors": {
+        "primary": "#465bc3",
+        "secondary": "#c3ae46",
+        "accent": "#28367b",
+        "background": "#ffffff",
+        "surface": "#f1f1f4",
+        "text": "#000000",
+        "text-light": "#ffffff"
+    },
+    "fonts": {
+        "heading": "\"Nunito\", sans-serif",
+        "body": "\"Playfair Display\", sans-serif"
+    },
+    "cardPalette": [
+        "#e3f2fd",
+        "#f3e5f5",
+        "#e8f5e9",
+        "#fff3e0",
+        "#fce4ec"
+    ]
+}
